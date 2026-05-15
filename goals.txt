@@ -1,0 +1,7 @@
+My Personal and Academic Goals for Next Year
+
+- Improve my programming skills by building real-world projects
+- Gain a deeper understanding of Linux system administration
+- Learn DevOps tools like Docker, CI/CD, and cloud platforms
+- Contribute to open-source projects on GitHub
+- Maintain consistent study habits and personal growth
