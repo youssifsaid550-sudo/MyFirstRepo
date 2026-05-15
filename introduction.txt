@@ -1,0 +1,5 @@
+Brief Introduction About Myself
+
+My name is Islam, and I am currently learning the foundations of Linux and version control systems. I have a strong passion for technology and software development, and I am committed to building my skills in programming and system administration. This repository is part of my journey to understand how Git and GitHub work for collaborative development.
+
+I am eager to expand my knowledge in areas such as automation, scripting, and DevOps practices. Through these exercises, I hope to gain hands-on experience with essential tools that every developer should master. I look forward to contributing to open-source projects and working effectively in team-based environments.
