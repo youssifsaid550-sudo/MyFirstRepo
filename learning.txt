@@ -1,3 +1,5 @@
+What I have learned from this course
+
 So far in this course, I have learned the fundamentals of Linux operating systems, including navigating the file system using command-line tools, managing files and directories, and understanding permissions. I have also gained a solid understanding of version control using Git, including how to create repositories, make commits, work with branches, and collaborate with others through pull requests and forking workflows on GitHub. These skills are essential for modern software development and teamwork.
 
 I look forward to deepening my knowledge in these areas and applying them to real-world projects.
